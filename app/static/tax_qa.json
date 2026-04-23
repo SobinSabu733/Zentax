@@ -1,0 +1,88 @@
+{
+    "qa_pairs": [
+        {
+            "question": "Hi there",
+            "answer": "Hello"
+        },
+        {
+            "question": "How are you",
+            "answer": "Good to see you again"
+        },
+        {
+            "question": "Is anyone there?",
+            "answer": "Hi there, how can I help?"
+        },
+        {
+            "question": "Hey",
+            "answer": "Hello"
+        },
+        {
+            "question": "Hola",
+            "answer": "Hello"
+        },
+        {
+            "question": "Hello",
+            "answer": "Hi there, how can I help?"
+        },
+        {
+            "question": "Good day",
+            "answer": "Good to see you again"
+        },
+        {
+            "question": "Bye",
+            "answer": "See you!"
+        },
+        {
+            "question": "See you later",
+            "answer": "Have a nice day"
+        },
+        {
+            "question": "Goodbye",
+            "answer": "Bye! Come back again soon."
+        },
+        {
+            "question": "Nice chatting to you, bye",
+            "answer": "See you!"
+        },
+        {
+            "question": "Till next time",
+            "answer": "Bye! Come back again soon."
+        },
+        {
+            "question": "Thanks",
+            "answer": "My pleasure"
+        },
+        {
+            "question": "Thank you",
+            "answer": "You're Welcome"
+        },
+        {
+            "question": "That's helpful",
+            "answer": "My pleasure"
+        },
+        {
+            "question": "Awesome, thanks",
+            "answer": "You're Welcome"
+        },
+        {
+            "question": "Thanks for helping me",
+            "answer": "My pleasure"
+        },
+        {
+            "question": "What is the basic exemption limit for income tax?",
+            "answer": "For the Financial Year 2023-24, the basic exemption limit under the new tax regime is Rs. 3 lakh for individuals. Under the old tax regime, it remains Rs. 2.5 lakh."
+        },
+        {
+            "question": "What are the tax slabs in India?",
+            "answer": "Under the new tax regime for FY 2023-24: \n0-3 lakh: Nil\n3-6 lakh: 5%\n6-9 lakh: 10%\n9-12 lakh: 15%\n12-15 lakh: 20%\nAbove 15 lakh: 30%"
+        },
+        {
+            "question": "What is Form 16?",
+            "answer": "Form 16 is a certificate issued by employers to their employees that contains details of salary paid and TDS deducted during a financial year. It is essential for filing your Income Tax Return."
+        },
+        {
+            "question": "When is the due date for filing ITR?",
+            "answer": "For most individual taxpayers, the due date for filing Income Tax Return (ITR) is July 31st following the end of the financial year. For taxpayers requiring tax audit, the due date is October 31st."
+        }
+    ]
+}

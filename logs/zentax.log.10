@@ -1,0 +1,134 @@
+2025-04-01 23:00:27,042 ERROR: Exception on /api/auth/signup [POST] [in C:\Zentax\venv\Lib\site-packages\flask\app.py:828]
+Traceback (most recent call last):
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 1463, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 872, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 870, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 855, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\app\auth.py", line 38, in signup
+    if User.query.filter_by(pan_number=data['pan_number']).first():
+       ^^^^
+NameError: name 'User' is not defined. Did you mean: 'Users'?
+2025-04-01 23:01:10,021 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-01 23:01:13,443 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-01 23:01:18,071 ERROR: Exception on /api/auth/signup [POST] [in C:\Zentax\venv\Lib\site-packages\flask\app.py:828]
+Traceback (most recent call last):
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 1463, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 872, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 870, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask\app.py", line 855, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\app\auth.py", line 38, in signup
+    if Users.query.filter_by(pan_number=data['pan_number']).first():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2754, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2853, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2239, in _execute_internal
+    bind = self.get_bind(**bind_arguments)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask_sqlalchemy\session.py", line 53, in get_bind
+    engines = self._db.engines
+              ^^^^^^^^^^^^^^^^
+  File "C:\Zentax\venv\Lib\site-packages\flask_sqlalchemy\extension.py", line 690, in engines
+    raise RuntimeError(
+RuntimeError: The current Flask app is not registered with this 'SQLAlchemy' instance. Did you forget to call 'init_app', or did you create multiple 'SQLAlchemy' instances?
+2025-04-01 23:35:32,551 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-01 23:35:48,168 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-01 23:35:50,029 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-01 23:35:53,576 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:32:48,020 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:32:52,720 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:34:53,196 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:34:56,976 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:35:01,400 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:35:07,282 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:35:31,063 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:35:36,917 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:35:48,409 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:35:53,440 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:36:02,320 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:36:06,041 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:36:14,617 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:36:21,152 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:37:05,616 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:37:12,418 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:37:46,422 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:37:52,693 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:38:18,386 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:38:27,193 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:38:54,579 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:39:00,765 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:39:29,456 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:39:36,606 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:40:07,327 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:40:13,520 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:49:46,948 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:49:52,098 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:49:54,234 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:50:00,287 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:50:34,027 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:50:38,374 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:50:43,912 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:50:47,967 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:50:59,196 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:51:03,255 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:52:11,258 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:52:15,252 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:52:51,471 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:52:55,616 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:53:15,508 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:53:20,136 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:59:37,804 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:59:53,087 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 00:59:56,704 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 00:59:58,193 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:00:01,937 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:03:15,517 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:03:20,684 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:03:55,114 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:03:59,752 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:05:02,990 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:05:08,271 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:07:46,542 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:07:54,095 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:08:19,242 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:08:24,690 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:08:31,695 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:08:37,705 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:08:46,030 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:08:50,637 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:08:52,989 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:08:58,069 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:09:34,315 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:09:38,684 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:09:44,505 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:09:48,840 INFO: Running migrations... [in C:\Zentax\app\__init__.py:77]
+2025-04-02 01:10:24,443 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
+2025-04-02 01:10:32,718 INFO: Zentax startup [in C:\Zentax\app\__init__.py:31]
